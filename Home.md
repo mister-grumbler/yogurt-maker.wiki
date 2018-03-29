@@ -15,4 +15,6 @@ The following modifications was done (see the picture below):
 3. Remove the connector of temperature sensor and solder it on back side of the board.
 4. Solder a 47..100nf SMD capacitor between reset pad and ground pad of the programming connector.
 
+![Front side of the modified W1209 board](https://github.com/mister-grumbler/yogurt-maker/blob/master/docs/w1209-mod-fs.jpg)
+![Back side of the modified W1209 board](https://github.com/mister-grumbler/yogurt-maker/blob/master/docs/w1209-mod-bs.jpg)
 _Oops! The board is already mounted into the housing so I have to get it out one day. The picture of modified board will be there soon. Sorry for that._
