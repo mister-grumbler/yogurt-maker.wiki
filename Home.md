@@ -17,4 +17,3 @@ The following modifications was done (see the picture below):
 
 ![Front side of the modified W1209 board](https://github.com/mister-grumbler/yogurt-maker/blob/master/docs/w1209-mod-fs.jpg)
 ![Back side of the modified W1209 board](https://github.com/mister-grumbler/yogurt-maker/blob/master/docs/w1209-mod-bs.jpg)
-_Oops! The board is already mounted into the housing so I have to get it out one day. The picture of modified board will be there soon. Sorry for that._
