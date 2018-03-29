@@ -14,6 +14,7 @@ The following modifications was done (see the picture below):
 2. Remove the relay, drill a pin-hole on the board and solder it on back side. Connect the pin of relay by the piece of wire to the pin of terminal block.
 3. Remove the connector of temperature sensor and solder it on back side of the board.
 4. Solder a 47..100nf SMD capacitor between reset pad and ground pad of the programming connector.
+5. Solder 4-pin connector on back side to have ST-Link programming device connected.
 
 ![Front side of the modified W1209 board](https://github.com/mister-grumbler/yogurt-maker/blob/master/docs/w1209-mod-fs.jpg)
 ![Back side of the modified W1209 board](https://github.com/mister-grumbler/yogurt-maker/blob/master/docs/w1209-mod-bs.jpg)
